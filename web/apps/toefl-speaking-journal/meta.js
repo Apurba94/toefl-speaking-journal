@@ -1,0 +1,1 @@
+window.SK_META = {"name": "toefl-speaking-journal", "title": "Speaking Journal", "exam": "TOEFL", "area": "TOEFL Speaking and Writing", "desc": "A daily one-minute recording diary with prompts, to make speaking English a habit.", "content": ["speaking_topics.json"], "n": 75};
